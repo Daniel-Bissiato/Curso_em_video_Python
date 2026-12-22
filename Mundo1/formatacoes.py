@@ -7,4 +7,4 @@ def caixa_simples(texto):
 
 # linha
 def linha_grande():
-    print(f'{"━" * 140 }')
+    print(f'{"━" * 130 }')
